@@ -1,0 +1,365 @@
+﻿esquema,grupo,numero_pieza,nombre_es,nombre_original_cn
+1,La impresora completa,20.202.0042,Impresora Centauri Carbon (unidad base),Centauri Carbon裸机
+2,La impresora completa,20.206.0042,Conjunto de la tapa superior de vidrio,玻璃上盖组件
+2,La impresora completa,20.203.0077,Módulo superior con el sistema de movimiento,上层运动套件
+2,La impresora completa,20.203.0078,Módulo inferior,下层套件
+3,Tapa superior de vidrio,05.201.0180,Tirador de la puerta de vidrio,玻璃门把手
+3,Tapa superior de vidrio,13.207.0002,Tapa superior de vidrio,上玻璃盖
+3,Tapa superior de vidrio,09.206.0027,Tornillo autorroscante Allen de cabeza abombada PA 3×10,半圆头内六角自攻螺钉PA 3*10
+3,Tapa superior de vidrio,03.202.0115,Placa de apoyo de los tornillos del tirador de la tapa superior,上玻璃把手螺钉垫板
+4,Módulo superior,20.203.0077,Módulo superior con el sistema de movimiento,上层运动套件
+5,Módulo superior,20.204.0192,Kit del bastidor superior,上框架套件
+5,Módulo superior,20.204.0195,Kit del extrusor,挤出机套件
+5,Módulo superior,20.204.0193,Kit de los ejes XY,XY轴套件
+5,Módulo superior,20.204.0194,Conjunto del ventilador auxiliar de capa,辅助模型冷却风扇组件
+6,Bastidor superior,20.204.0192,Kit del bastidor superior,上框架套件
+7,Bastidor superior,20.205.0115,Conjunto de la cubierta de plástico del bastidor superior,上框架塑料外壳组件
+7,Bastidor superior,20.205.0110,Conjunto del tensor de correa XY con rodillo,XY轴惰轮张紧器组件
+7,Bastidor superior,20.205.0112,Conjunto del soporte derecho del motor XY,XY右电机座组件
+7,Bastidor superior,20.205.0111,Conjunto del soporte izquierdo del motor XY,XY左电机座组件
+7,Bastidor superior,20.205.0116,Conjunto de la cadena portacables del cabezal,挤出头拖链组件
+7,Bastidor superior,20.205.0113,Conjunto de la polea loca delantera izquierda,左前惰轮固定组件
+7,Bastidor superior,20.205.0114,Conjunto de la polea loca delantera derecha,右前惰轮固定组件
+8,Tensor de la correa XY,09.202.0064,Tornillo Allen de cabeza abombada con arandela M3×6,内六角半圆头带垫片螺钉 M3*6
+8,Tensor de la correa XY,06.210.0004,Polea loca de la correa dentada,同步带惰轮
+8,Tensor de la correa XY,05.201.0214,Soporte del tensor de la correa XY,XY轴皮带张紧惰轮支架
+8,Tensor de la correa XY,20.205.0110,Conjunto del tensor de correa XY con rodillo,XY轴惰轮张紧器组件
+8,Tensor de la correa XY,06.204.0017,Muelle tensor de la correa X/Y,X/Y轴同步带张紧弹簧
+8,Tensor de la correa XY,06.208.0004,Pasador φ5×15 mm,φ5x15mm销钉轴
+9,Soporte izquierdo del motor XY,20.205.0111,Conjunto del soporte izquierdo del motor XY,XY左电机座组件
+9,Soporte izquierdo del motor XY,09.202.0061,Tornillo Allen de cabeza abombada M3×10,内六角半圆头螺钉 M3*10
+9,Soporte izquierdo del motor XY,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+9,Soporte izquierdo del motor XY,06.210.0004,Polea loca de la correa dentada,同步带惰轮
+9,Soporte izquierdo del motor XY,09.206.0023,"Tornillo autorroscante Phillips de cabeza redonda, punta roma, PB M5×14",十字圆头平尾自攻螺钉 PB M5*14
+9,Soporte izquierdo del motor XY,05.201.0238,"Soporte izquierdo del motor X/Y, versión B",X/Y电机左固定座-B版本
+9,Soporte izquierdo del motor XY,08.201.0029,Motor paso a paso 42-60,42-60步进电机
+9,Soporte izquierdo del motor XY,06.208.0005,Pasador φ5×20,φ5x20销钉轴
+10,Soporte derecho del motor XY,09.202.0061,Tornillo Allen de cabeza abombada M3×10,内六角半圆头螺钉 M3*10
+10,Soporte derecho del motor XY,06.210.0004,Polea loca de la correa dentada,同步带惰轮
+10,Soporte derecho del motor XY,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+10,Soporte derecho del motor XY,09.206.0023,"Tornillo autorroscante Phillips de cabeza redonda, punta roma, PB M5×14",十字圆头平尾自攻螺钉 PB M5*14
+10,Soporte derecho del motor XY,05.201.0239,"Soporte derecho del motor X/Y, versión B",X/Y电机右固定座-B版本
+10,Soporte derecho del motor XY,06.208.0005,Pasador φ5×20,φ5x20销钉轴
+10,Soporte derecho del motor XY,20.205.0112,Conjunto del soporte derecho del motor XY,XY右电机座组件
+10,Soporte derecho del motor XY,08.201.0029,Motor paso a paso 42-60,42-60步进电机
+11,Polea loca delantera izquierda,09.202.0061,Tornillo Allen de cabeza abombada M3×10,内六角半圆头螺钉 M3*10
+11,Polea loca delantera izquierda,06.210.0004,Polea loca de la correa dentada,同步带惰轮
+11,Polea loca delantera izquierda,20.205.0113,Conjunto de la polea loca delantera izquierda,左前惰轮固定组件
+11,Polea loca delantera izquierda,05.201.0240,"Soporte de la polea loca delantera izquierda, versión B",左前惰轮固定件-B版本
+11,Polea loca delantera izquierda,06.208.0005,Pasador φ5×20,φ5x20销钉轴
+12,Polea loca delantera derecha,09.202.0061,Tornillo Allen de cabeza abombada M3×10,内六角半圆头螺钉 M3*10
+12,Polea loca delantera derecha,06.210.0004,Polea loca de la correa dentada,同步带惰轮
+12,Polea loca delantera derecha,09.202.0060,Tornillo Allen de cabeza abombada M3×12,内六角半圆头螺钉 M3*12
+12,Polea loca delantera derecha,05.201.0241,"Soporte de la polea loca delantera derecha, versión B",右前惰轮固定件-B版本
+12,Polea loca delantera derecha,06.208.0005,Pasador φ5×20,φ5x20销钉轴
+12,Polea loca delantera derecha,05.201.0188,Tope de accionamiento de la cuchilla,切刀撞击块
+12,Polea loca delantera derecha,20.205.0114,Conjunto de la polea loca delantera derecha,右前惰轮固定组件
+13,Cubierta de plástico del bastidor superior,09.206.0028,"Tornillo autorroscante Allen de cabeza baja, punta roma, M3×6",薄头内六角平尾自攻螺钉M3*6
+13,Cubierta de plástico del bastidor superior,12.204.0064,"Junta de EVA de la tapa superior de vidrio, 17.5",上玻璃盖EVA泡棉-17.5
+13,Cubierta de plástico del bastidor superior,12.204.0059,"Junta de EVA de la tapa superior de vidrio, H10",上玻璃盖EVA泡棉-H10
+13,Cubierta de plástico del bastidor superior,09.202.0034,Tornillo Allen de cabeza abombada M3×40,内六角半圆头螺M3*40
+13,Cubierta de plástico del bastidor superior,20.205.0115,Conjunto de la cubierta de plástico del bastidor superior,上框架塑料外壳组件
+13,Cubierta de plástico del bastidor superior,09.202.0045,Tornillo Allen de cabeza abombada M3×25,内六角半圆头螺M3*25
+13,Cubierta de plástico del bastidor superior,12.204.0075B,Almohadilla amortiguadora lateral de la cadena portacables,拖链侧边防撞棉
+13,Cubierta de plástico del bastidor superior,05.201.0242,"Embellecedor de plástico del bastidor superior, versión B",上框架塑料包裹件-B版本
+13,Cubierta de plástico del bastidor superior,05.201.0243,"Base de plástico de la cubierta del bastidor superior, versión B",上框架塑料底壳-B版本
+13,Cubierta de plástico del bastidor superior,04.210.0029,Tira LED de iluminación,照明灯带
+13,Cubierta de plástico del bastidor superior,05.201.0244,Sujeción de la tira LED,灯带压块
+14,Cadena portacables del cabezal,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+14,Cadena portacables del cabezal,06.209.0020,Cadena portacables del cabezal,挤出头拖链
+14,Cadena portacables del cabezal,09.201.0038,Tornillo Allen avellanado M3×8,内六角沉头螺钉 M3*8
+14,Cadena portacables del cabezal,09.203.0033,Tornillo Allen escalonado de cabeza cilíndrica 4×4.8×M3,内六角圆柱头台阶螺钉 4x4.8xM3
+14,Cadena portacables del cabezal,05.209.0045,Terminal de fijación de la cadena portacables,拖链固定头
+14,Cadena portacables del cabezal,20.205.0116,Conjunto de la cadena portacables del cabezal,挤出头拖链组件
+14,Cadena portacables del cabezal,02.202.0007,Placa del bastidor superior,上框架板
+14,Cadena portacables del cabezal,12.204.0065,Almohadilla amortiguadora de PU de la puerta frontal de vidrio,前玻璃门PU减震棉
+14,Cadena portacables del cabezal,09.210.0004,Tornillo Allen de cabeza cilíndrica M4×16,内六角杯头螺钉 M4*16
+15,Ventilador auxiliar de capa,20.204.0194,Conjunto del ventilador auxiliar de capa,辅助模型冷却风扇组件
+16,Ventilador auxiliar de capa,09.206.0003,"Tornillo autorroscante Phillips de cabeza alomada, punta aguda, PA 3×8",十字盘头尖尾自攻螺钉/PA 3*8
+16,Ventilador auxiliar de capa,09.206.0020,"Tornillo autorroscante Phillips de cabeza alomada, punta roma, 3×14",十字盘头平尾自攻螺钉 3*14
+16,Ventilador auxiliar de capa,05.201.0184,Carcasa del conducto del ventilador auxiliar,辅助风扇导风件壳
+16,Ventilador auxiliar de capa,04.203.0031,Ventilador axial 8020,8020轴流风扇
+16,Ventilador auxiliar de capa,12.204.0060,Elemento filtrante,过滤芯
+16,Ventilador auxiliar de capa,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+16,Ventilador auxiliar de capa,09.206.0011,"Tornillo autorroscante Phillips avellanado, punta autoperforante, KT 5×10",十字沉头割尾开槽自攻螺钉/KT 5*10
+16,Ventilador auxiliar de capa,01.201.0049,Placa adaptadora auxiliar,辅助转接板
+16,Ventilador auxiliar de capa,04.203.0032,Ventilador 7530,7530风扇
+16,Ventilador auxiliar de capa,05.201.0185,Tapa trasera del ventilador auxiliar,辅助风扇背包盖子
+17,Ejes XY,20.204.0193,Kit de los ejes XY,XY轴套件
+18,Ejes XY,06.202.0014,Eje guía del eje X,X光轴
+18,Ejes XY,06.202.0013,Eje guía del eje Y,Y光轴
+18,Ejes XY,03.203.0012,Placa de fijación del eje Y,Y光轴固定钣金
+18,Ejes XY,20.205.0117,Conjunto del bloque de fijación del eje X,X轴固定块组件
+18,Ejes XY,06.201.0026,Rodamiento lineal LM8LUU,LM8LUU直线轴承
+18,Ejes XY,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+19,Bloque de fijación del eje X,09.202.0058,Tornillo Allen de cabeza abombada M3×4,内六角半圆头螺钉 M3*4
+19,Bloque de fijación del eje X,03.203.0011,Placa de fijación del eje X,X光轴固定钣金
+19,Bloque de fijación del eje X,06.208.0005,Pasador φ5×20,φ5x20销钉轴
+19,Bloque de fijación del eje X,06.210.0004,Polea loca de la correa dentada,同步带惰轮
+19,Bloque de fijación del eje X,03.203.0013,Placa de fijación del rodamiento del eje Y,Y轴轴承固定钣金
+19,Bloque de fijación del eje X,20.205.0117,Conjunto del bloque de fijación del eje X,X轴固定块组件
+19,Bloque de fijación del eje X,05.201.0190,Bloque de fijación del eje Y,Y轴光轴固定块
+20,Correa dentada de los ejes XY,20.205.0118,Conjunto de la correa dentada de los ejes XY,XY轴同步带组件
+20,Correa dentada de los ejes XY,05.202.0001,Correa dentada abierta 2M-W6,2M-W6开口同步带
+21,Carro del extrusor,05.201.0203,Placa delantera del carro del extrusor,挤出机前滑块板
+21,Carro del extrusor,09.202.0060,Tornillo Allen de cabeza abombada M3×12,内六角半圆头螺钉 M3*12
+21,Carro del extrusor,05.201.0211,Sujeción de la correa XY,XY皮带固定卡片
+21,Carro del extrusor,06.201.0027,Rodamiento lineal LMS8LUU,LMS8LUU直线轴承
+21,Carro del extrusor,05.201.0204,Placa trasera del carro del extrusor,挤出机后滑块板
+22,Extrusor,20.204.0195,Kit del extrusor,挤出机套件
+23,Extrusor,05.201.0206,Tapa trasera del cabezal,挤出头后壳
+23,Extrusor,20.205.0123,Conjunto de la carcasa del cabezal,挤出头外壳组件
+23,Extrusor,09.202.0061,Tornillo Allen de cabeza abombada M3×10,内六角半圆头螺钉 M3*10
+23,Extrusor,20.205.0124,Conjunto del conducto de aire del cabezal,挤出头风道组件
+24,Carcasa del cabezal,05.201.0205,Carcasa del cabezal,挤出头外壳
+24,Carcasa del cabezal,09.201.0032,Tornillo Allen avellanado M3×6,内六角沉头螺钉 M3*6
+24,Carcasa del cabezal,20.205.0123,Conjunto de la carcasa del cabezal,挤出头外壳组件
+24,Carcasa del cabezal,06.209.0021,Imán de la tapa del cabezal,挤出头盖磁铁
+25,Conducto de aire del cabezal,09.206.0025,"Tornillo autorroscante Allen de cabeza cilíndrica, punta roma, M3×5",圆柱头内六角平尾自攻螺钉 M3*5
+25,Conducto de aire del cabezal,04.203.0028,Ventilador radial 5020,5020鼓风风扇
+25,Conducto de aire del cabezal,05.201.0202,Conducto del ventilador de capa,模型冷却风道
+25,Conducto de aire del cabezal,20.205.0124,Conjunto del conducto de aire del cabezal,挤出头风道组件
+25,Conducto de aire del cabezal,05.201.0227,Carcasa magnética del conducto del cabezal,挤出头磁吸风道壳
+25,Conducto de aire del cabezal,09.206.0019,"Tornillo autorroscante Phillips de cabeza redonda con valona, punta roma, 2.6×14",十字圆头带介平尾自攻螺钉 2.6*14
+26,Mecanismo del extrusor,09.202.0060,Tornillo Allen de cabeza abombada M3×12,内六角半圆头螺钉 M3*12
+26,Mecanismo del extrusor,09.202.0057,Tornillo Allen de cabeza abombada M2.5×6,内六角半圆头螺钉 M2.5*6
+26,Mecanismo del extrusor,20.205.0120,Conjunto de la cuchilla de filamento,切刀组件
+26,Mecanismo del extrusor,05.205.0008,Tubo de PTFE de alimentación de filamento,进料铁氟龙管
+26,Mecanismo del extrusor,01.201.0046,Placa de comunicación del extrusor,挤出机通讯板
+26,Mecanismo del extrusor,20.205.0119,Conjunto de la reductora del extrusor,齿轮箱组件
+26,Mecanismo del extrusor,20.205.0121,Kit de boquilla,喷嘴套件
+26,Mecanismo del extrusor,08.201.0030,Motor paso a paso redondo 36×20,36x20圆形步进电机
+26,Mecanismo del extrusor,09.206.0010,"Tornillo autorroscante Phillips de cabeza alomada, punta aguda, PA 2×6",十字盘头尖尾自攻螺钉/PA 2*6
+26,Mecanismo del extrusor,04.210.0016,Placa de conexión del calentador de la boquilla,喷头加热接口板
+26,Mecanismo del extrusor,20.205.0122,Conjunto del ventilador del disipador,散热风扇组件
+26,Mecanismo del extrusor,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+27,Reductora del extrusor,20.205.0119,Conjunto de la reductora del extrusor,齿轮箱组件
+28,Reductora del extrusor,09.203.0020,Tornillo Allen de cabeza cilíndrica baja M3×14,薄头内六角圆柱头螺钉 M3*14
+28,Reductora del extrusor,09.205.0011,Tuerca cuadrada M3,方形螺母M3
+28,Reductora del extrusor,05.201.0209,Soporte del engranaje de alimentación,挤出齿支架
+28,Reductora del extrusor,02.204.0010,Engranaje de alimentación compuesto SKD11,SKD11挤出组合齿轮
+28,Reductora del extrusor,05.209.0049,Racor recto del tubo de PTFE,特氟龙管直通接头
+28,Reductora del extrusor,09.202.0059,Tornillo Allen de cabeza abombada M3×20,内六角半圆头螺钉 M3*20
+28,Reductora del extrusor,06.204.0015,Muelle del extrusor,挤出机弹簧
+28,Reductora del extrusor,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+28,Reductora del extrusor,05.201.0208,Tapa de plástico del mecanismo de alimentación,挤出齿塑胶盖
+28,Reductora del extrusor,06.211.0002,Pasador φ3×15,φ3x15销钉轴
+28,Reductora del extrusor,05.201.0207,Carcasa del mecanismo de alimentación,挤出齿外壳
+28,Reductora del extrusor,06.201.0015,Rodamiento MR84zz,MR84zz轴承
+28,Reductora del extrusor,02.204.0011,Engranaje reductor compuesto SKD11,SKD11减速组合齿轮
+28,Reductora del extrusor,06.211.0003,Pasador φ3×24,φ3x24销钉轴
+29,Cuchilla de filamento,09.202.0058,Tornillo Allen de cabeza abombada M3×4,内六角半圆头螺钉 M3*4
+29,Cuchilla de filamento,06.209.0019,Cuchilla de filamento,耗材切刀
+29,Cuchilla de filamento,06.204.0016,Muelle de torsión de la cuchilla,切刀扭簧
+29,Cuchilla de filamento,20.205.0120,Conjunto de la cuchilla de filamento,切刀组件
+29,Cuchilla de filamento,05.201.0210,Soporte de la cuchilla,切刀支架
+29,Cuchilla de filamento,09.211.0008,Tornillo Allen escalonado de cabeza plana,扁平头内六角台阶螺钉
+30,Kit de boquilla,20.205.0121,Kit de boquilla,喷嘴套件
+30,Kit de boquilla,09.101.0230,Tornillo Allen de cabeza cilíndrica,杯头内六角螺丝
+30,Kit de boquilla,02.208.0008,Conjunto del hotend,热端组合件
+30,Kit de boquilla,03.203.0008,Anillo de retención del calentador,加热片卡环
+30,Kit de boquilla,02.207.0055,Boquilla de latón y acero templado,黄铜硬化钢喷嘴
+30,Kit de boquilla,04.210.0018,Calentador cerámico,陶瓷加热片
+30,Kit de boquilla,04.208.0020,Termistor de la boquilla,喷头热敏电阻
+30,Kit de boquilla,05.209.0038,Funda de silicona del bloque calefactor,加热块硅胶套
+31,Ventilador del disipador,09.206.0020,"Tornillo autorroscante Phillips de cabeza alomada, punta roma, 3×14",十字盘头平尾自攻螺钉 3*14
+31,Ventilador del disipador,20.205.0122,Conjunto del ventilador del disipador,散热风扇组件
+31,Ventilador del disipador,04.203.0029,Ventilador axial 3010,3010轴流风扇
+31,Ventilador del disipador,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+31,Ventilador del disipador,05.201.0201,Conducto del disipador,散热片导风件
+32,Módulo inferior,20.203.0078,Módulo inferior,下层套件
+33,Módulo inferior,20.205.0135,Conjunto de limpieza de la boquilla,擦料组件
+33,Módulo inferior,20.205.0139,Conjunto del panel derecho de la carcasa,右封箱板组件
+33,Módulo inferior,02.203.0103,Columna trasera derecha (perfil),右后立柱型材
+33,Módulo inferior,20.205.0141,Conjunto del panel trasero de la carcasa,后封箱板组件
+33,Módulo inferior,02.203.0102,Travesaño trasero,后横梁板
+33,Módulo inferior,20.205.0129,Conjunto de la columna delantera derecha (perfil),右前立柱型材组件
+33,Módulo inferior,20.205.0132,Conjunto trasero del eje Z: husillo y eje,Z轴后丝杆光轴组件
+33,Módulo inferior,20.205.0131,Conjunto derecho del eje Z: husillo y eje,Z轴右丝杆光轴组件
+33,Módulo inferior,20.205.0138,Conjunto del panel izquierdo de la carcasa,左封箱板组件
+33,Módulo inferior,20.205.0134,Conjunto de la cámara,摄像头组件
+33,Módulo inferior,02.203.0105,Columna trasera izquierda (perfil),左后立柱型材
+33,Módulo inferior,20.206.0041,Conjunto de la puerta frontal de vidrio,前玻璃门组件
+33,Módulo inferior,20.205.0130,Conjunto izquierdo del eje Z: husillo y eje,Z轴左丝杆光轴组件
+33,Módulo inferior,02.203.0106,Columna delantera izquierda (perfil),左前立柱型材
+33,Módulo inferior,20.204.0196,Kit del chasis inferior,底壳套件
+33,Módulo inferior,20.204.0198,Kit de la plataforma de impresión,打印平台套件
+34,Chasis inferior,20.204.0196,Kit del chasis inferior,底壳套件
+35,Chasis inferior,20.205.0125,Conjunto del bastidor inferior,底部框架组件
+35,Chasis inferior,20.205.0126,Conjunto del interruptor,开关组件
+35,Chasis inferior,20.205.0128,Conjunto de la pantalla,屏幕组件
+35,Chasis inferior,20.205.0127,Conjunto del tensor de correa del eje Z,Z轴同步带张紧器组件
+36,Bastidor inferior,02.202.0010,"Placa del bastidor inferior, versión B",底部框架板-B版本
+36,Bastidor inferior,03.202.0103,Placa de cierre superior del chasis inferior fundido,压铸底壳上封闭板
+36,Bastidor inferior,03.202.0117,Tapa inferior,底部盖板
+37,Bastidor inferior,01.201.0048,Placa de control de la cama caliente (CA),交流热床控制板
+37,Bastidor inferior,05.209.0042,Funda protectora del cable de la cama caliente,热床护线圈
+37,Bastidor inferior,08.201.0028,Motor paso a paso 42-40,42-40步进电机
+37,Bastidor inferior,05.201.0200,Caja de la placa de control de calefacción (CA),交流加热控制板盒子
+37,Bastidor inferior,03.202.0105,Puente metálico de cables del chasis inferior,底壳过线桥钣金
+37,Bastidor inferior,13.204.0008,Pata de apoyo,脚垫
+37,Bastidor inferior,01.201.0045,Placa base,主板
+37,Bastidor inferior,04.203.0030,Ventilador axial 4020,4020轴流风扇
+37,Bastidor inferior,04.201.0024,"Fuente conmutada de amplio rango de tensión, 100 W",宽压开关电源-100W
+37,Bastidor inferior,05.201.0181,Tope inferior de la puerta,门下挡边
+38,Polea loca y rodamiento con brida,06.210.0004,Polea loca de la correa dentada,同步带惰轮
+38,Polea loca y rodamiento con brida,06.201.0030,Rodamiento con brida F605ZZ,F605ZZ法兰轴承
+39,Interruptor,20.205.0146,Conjunto del interruptor,开关组件
+40,Interruptor,04.202.0010,Interruptor combinado,组合开关
+40,Interruptor,04.206.0002,Fusible,保险丝
+40,Interruptor,09.201.0032,Tornillo Allen avellanado M3×6,内六角沉头螺钉 M3*6
+41,Pantalla,20.205.0128,Conjunto de la pantalla,屏幕组件
+42,Pantalla,09.202.0062,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8
+42,Pantalla,05.201.0198,Tapa trasera de la pantalla,屏幕后盖
+42,Pantalla,05.201.0197,Carcasa de la pantalla,屏幕壳
+42,Pantalla,07.201.0010,Pantalla,显示屏
+43,Tensor de la correa del eje Z,20.205.0127,Conjunto del tensor de correa del eje Z,Z轴同步带张紧器组件
+44,Tensor de la correa del eje Z,05.201.0215,Soporte del tensor de la correa del eje Z,Z轴皮带张紧惰轮座
+44,Tensor de la correa del eje Z,06.208.0004,Pasador φ5×15 mm,φ5x15mm销钉轴
+44,Tensor de la correa del eje Z,06.204.0018,Muelle de tracción de la correa del eje Z,Z轴同步带拉簧
+44,Tensor de la correa del eje Z,06.210.0004,Polea loca de la correa dentada,同步带惰轮
+44,Tensor de la correa del eje Z,05.202.0013,Correa dentada del eje Z,Z轴同步皮带
+45,Columna delantera izquierda,02.203.0106,Columna delantera izquierda (perfil),左前立柱型材
+46,Columna delantera derecha,20.205.0129,Conjunto de la columna delantera derecha (perfil),右前立柱型材组件
+47,Columna delantera derecha,20.205.0133,Conjunto del imán de la puerta frontal,前门磁铁组件
+47,Columna delantera derecha,12.204.0062,Junta de EVA de la puerta frontal de vidrio,前玻璃门EVA泡棉
+47,Columna delantera derecha,02.203.0104,Columna delantera derecha (perfil),右前立柱型材
+48,Imán de la puerta frontal,20.205.0133,Conjunto del imán de la puerta frontal,前门磁铁组件
+49,Imán de la puerta frontal,06.209.0018,Imán de la puerta frontal,前门磁铁
+49,Imán de la puerta frontal,05.201.0189,Soporte del imán de la puerta frontal,前门磁铁座
+49,Imán de la puerta frontal,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+50,Columna trasera derecha,05.209.0041,Abrazadera de cable HC-0,线扣-HC-0
+50,Columna trasera derecha,05.203.0008,Separador de ABS,ABS隔离柱
+50,Columna trasera derecha,02.203.0103,Columna trasera derecha (perfil),右后立柱型材
+51,Columna trasera izquierda,05.209.0041,Abrazadera de cable HC-0,线扣-HC-0
+51,Columna trasera izquierda,02.203.0105,Columna trasera izquierda (perfil),左后立柱型材
+52,Travesaño trasero,02.203.0102,Travesaño trasero,后横梁板
+53,Limpieza de la boquilla,20.205.0135,Conjunto de limpieza de la boquilla,擦料组件
+54,Limpieza de la boquilla,13.201.0025,Cepillo de silicona para la boquilla,喷嘴硅胶刷
+54,Limpieza de la boquilla,09.202.0058,Tornillo Allen de cabeza abombada M3×4,内六角半圆头螺钉 M3*4
+54,Limpieza de la boquilla,03.202.0118,Soporte del cepillo de silicona,硅胶刷固定架
+54,Limpieza de la boquilla,03.202.0114,Placa receptora de la bandeja de limpieza,擦料盒接料钣金
+54,Limpieza de la boquilla,05.201.0221,Bloque giratorio de recogida de residuos,接料转动块
+54,Limpieza de la boquilla,09.202.0060,Tornillo Allen de cabeza abombada M3×12,内六角半圆头螺钉 M3*12
+54,Limpieza de la boquilla,09.211.0008,Tornillo Allen escalonado de cabeza plana,扁平头内六角台阶螺钉
+54,Limpieza de la boquilla,05.201.0220,Bandeja de residuos,接料盒子
+54,Limpieza de la boquilla,09.211.0007,Tornillo eje Allen de cabeza plana,扁平头内六角转轴螺钉
+54,Limpieza de la boquilla,09.202.0062,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8
+54,Limpieza de la boquilla,05.201.0222,Brazo basculante de limpieza,擦料摆杆
+55,Cámara,20.205.0134,Conjunto de la cámara,摄像头组件
+56,Cámara,09.206.0010,"Tornillo autorroscante Phillips de cabeza alomada, punta aguda, PA 2×6",十字盘头尖尾自攻螺钉/PA 2*6
+56,Cámara,05.201.0216B,"Carcasa de la cámara, versión B",摄像头外壳B版本
+56,Cámara,04.210.0030,"Módulo de cámara, sin LED",摄像头模块-无灯珠
+57,Puerta frontal de vidrio,20.206.0041,Conjunto de la puerta frontal de vidrio,前玻璃门组件
+58,Puerta frontal de vidrio,06.209.0024B,"Bisagra amortiguada superior, versión B",上阻尼铰链-B版本
+58,Puerta frontal de vidrio,09.211.0006,Tornillo Allen de cabeza plana ancha M3×4,大平头内六角螺钉 M3*4
+58,Puerta frontal de vidrio,06.209.0025B,"Bisagra amortiguada inferior, versión B",下阻尼铰链-B版本
+59,Puerta frontal de vidrio,13.207.0001B,Puerta frontal de vidrio,前玻璃门
+59,Puerta frontal de vidrio,05.201.0180,Tirador de la puerta de vidrio,玻璃门把手
+59,Puerta frontal de vidrio,03.202.0106,Placa de acero del cierre magnético de la puerta,前门玻璃磁吸铁片
+59,Puerta frontal de vidrio,09.206.0027,Tornillo autorroscante Allen de cabeza abombada PA 3×10,半圆头内六角自攻螺钉PA 3*10
+60,Bisagra amortiguada superior,06.209.0024,Bisagra amortiguada superior,上阻尼铰链
+61,Bisagra amortiguada inferior,06.209.0025,Bisagra amortiguada inferior,下阻尼铰链
+62,Panel trasero,20.205.0141,Conjunto del panel trasero de la carcasa,后封箱板组件
+63,Panel trasero,09.202.0058,Tornillo Allen de cabeza abombada M3×4,内六角半圆头螺钉 M3*4
+63,Panel trasero,03.202.0125,"Panel trasero de la carcasa, versión B",后封箱板-B版本
+63,Panel trasero,12.204.0073,Almohadilla amortiguadora del panel de la carcasa,封箱钣金减震棉
+64,Panel derecho,20.205.0139,Conjunto del panel derecho de la carcasa,右封箱板组件
+65,Panel derecho,09.202.0058,Tornillo Allen de cabeza abombada M3×4,内六角半圆头螺钉 M3*4
+65,Panel derecho,03.202.0127,"Panel derecho de la carcasa, versión C",右侧封箱板-C版本
+65,Panel derecho,12.204.0073,Almohadilla amortiguadora del panel de la carcasa,封箱钣金减震棉
+65,Panel derecho,05.201.0229,Base del portabobinas,料架底座
+65,Panel derecho,05.201.0228,Portabobinas de plástico,塑胶料架
+65,Panel derecho,09.202.0062,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8
+66,Panel izquierdo,20.205.0138,Conjunto del panel izquierdo de la carcasa,左封箱板组件
+67,Panel izquierdo,03.202.0101,Panel izquierdo de la carcasa,左侧封箱板
+67,Panel izquierdo,12.204.0073,Almohadilla amortiguadora del panel de la carcasa,封箱钣金减震棉
+67,Panel izquierdo,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6
+68,Sensor de fin de filamento,20.204.0204,Conjunto del sensor de fin de filamento Centauri Carbon,Centauri Carbon 断料检测组件
+69,Sensor de fin de filamento,06.201.0007,Rodamiento en V 624,624V型轴承
+69,Sensor de fin de filamento,05.209.0049,Racor del tubo de PTFE con junta de silicona,特氟龙管接头-带硅胶圈
+69,Sensor de fin de filamento,09.206.0027,Tornillo autorroscante Allen de cabeza abombada PA 3×10,半圆头内六角自攻螺钉PA 3*10
+69,Sensor de fin de filamento,05.201.0212,Carcasa del sensor de filamento,断料检测外壳
+69,Sensor de fin de filamento,01.201.0017,Placa del sensor óptico (PCBA),光电开关PCBA
+69,Sensor de fin de filamento,03.202.0121,Soporte del sensor de filamento,断料检测固定架
+69,Sensor de fin de filamento,03.202.0120,Tapa del sensor de filamento,断料检测盖板
+69,Sensor de fin de filamento,05.201.0213,Tapa inferior del sensor de filamento,断料检测底盖
+69,Sensor de fin de filamento,06.201.0011,Rodamiento MR93ZZ,MR93ZZ轴承
+69,Sensor de fin de filamento,06.204.0008,Muelle de compresión D6×15,压缩弹簧D6x15
+69,Sensor de fin de filamento,09.211.0009,Tornillo Allen escalonado de cabeza plana φ4×1.2×M3,扁平头内六角台阶螺钉 φ4*1.2*M3
+69,Sensor de fin de filamento,06.208.0001,Pasador φ3×10,φ3x10销钉轴
+69,Sensor de fin de filamento,05.201.0217,Soporte del rodillo de presión,压料轮架
+70,Plataforma de impresión,20.204.0198,Kit de la plataforma de impresión,打印平台套件
+71,Plataforma de impresión,06.204.0020,Muelle de compresión para matrices D10×20,模具弹簧D10X20
+71,Plataforma de impresión,20.205.0137,Conjunto del soporte metálico de la cama caliente,热床支撑板金组件
+71,Plataforma de impresión,20.205.0136,Conjunto de la cama caliente,热床板组件
+71,Plataforma de impresión,13.202.0026,Placa de la plataforma de impresión,打印平台面板
+71,Plataforma de impresión,09.201.0039,Tornillo Allen avellanado M4×14,内六角沉头螺钉 M4*14
+71,Plataforma de impresión,09.205.0016,Tuerca casquillo de unión M4×16,对锁螺母M4x16
+72,Cama caliente,20.205.0136,Conjunto de la cama caliente,热床板组件
+73,Cama caliente,04.209.0014,Placa de aluminio de la cama caliente,热床铝基板
+73,Cama caliente,12.204.0013,Aislante térmico de alta temperatura,高温棉
+73,Cama caliente,09.202.0068,Tornillo Phillips de cabeza redonda M3×3,十字半圆头螺钉M3*3
+73,Cama caliente,13.202.0018,Lámina magnética flexible,软磁贴
+73,Cama caliente,04.202.0016,Termostato de seguridad,温控开关
+73,Cama caliente,09.206.0022,Tornillo autorroscante Phillips avellanado 3×8,十字沉头自攻螺钉 3*8
+73,Cama caliente,09.207.0009,"Tornillo Phillips de cabeza redonda con arandela, PWM3×8",十字半圆头带垫片组合螺钉PWM3*8
+73,Cama caliente,05.201.0199,Bandeja inferior de la cama caliente,热床托盘
+74,Soporte de la cama caliente,20.205.0137,Conjunto del soporte metálico de la cama caliente,热床支撑板金组件
+75,Soporte de la cama caliente,01.201.0047,Placa adaptadora de las galgas extensométricas,应变片转接板
+75,Soporte de la cama caliente,04.210.0020,"Sensor de presión para nivelar la cama, cable corto",压力调平传感器-短线
+75,Soporte de la cama caliente,04.210.0025,"Sensor de presión para nivelar la cama, cable largo",压力调平传感器-长线
+75,Soporte de la cama caliente,03.202.0116,"Soporte metálico de la cama caliente, versión B",热床支撑钣金-B版本
+76,Conjunto izquierdo del eje Z,20.205.0130,Conjunto izquierdo del eje Z: husillo y eje,Z轴左丝杆光轴组件
+77,Conjunto izquierdo del eje Z,05.201.0235,"Bloque de fijación delantero izquierdo del eje Z, versión B",Z轴左前固定块-B版本
+77,Conjunto izquierdo del eje Z,09.202.0067,Tornillo Allen de cabeza abombada M4×12,内六角半圆头螺钉 M4*12
+77,Conjunto izquierdo del eje Z,05.201.0234,"Unión delantera izquierda de la plataforma con el eje Z, versión B",Z轴左前打印平台连接件-B版本
+77,Conjunto izquierdo del eje Z,09.201.0035,Tornillo Allen avellanado M3×12,内六角沉头螺钉 M3*12
+77,Conjunto izquierdo del eje Z,09.204.0027,Arandela plana M4,平垫 M4
+77,Conjunto izquierdo del eje Z,06.201.0029,Rodamiento lineal LMT8LUU,LMT8LUU直线轴承
+77,Conjunto izquierdo del eje Z,06.201.0010,Rodamiento con brida MF148zz,MF148zz法兰轴承
+77,Conjunto izquierdo del eje Z,06.202.0015,Eje guía del eje Z,Z光轴
+77,Conjunto izquierdo del eje Z,09.202.0062,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8
+77,Conjunto izquierdo del eje Z,06.203.0006,Tuerca del husillo trapezoidal,T型丝杆螺母
+77,Conjunto izquierdo del eje Z,09.204.0023,Arandela plana M5,平垫M5
+77,Conjunto izquierdo del eje Z,05.209.0040,Funda de silicona,硅胶套管
+77,Conjunto izquierdo del eje Z,06.203.0016,"Husillo del eje Z, T8",Z轴丝杆-T8
+77,Conjunto izquierdo del eje Z,09.202.0064,Tornillo Allen de cabeza abombada con arandela M3×6,内六角半圆头带垫片螺钉 M3*6
+77,Conjunto izquierdo del eje Z,20.206.0045,Conjunto de la polea dentada D5,D5同步轮组件
+78,Conjunto derecho del eje Z,20.205.0131,Conjunto derecho del eje Z: husillo y eje,Z轴右丝杆光轴组件
+79,Conjunto derecho del eje Z,09.204.0027,Arandela plana M4,平垫 M4
+79,Conjunto derecho del eje Z,05.201.0236,"Bloque de fijación delantero derecho del eje Z, versión B",Z轴右前固定块-B版本
+79,Conjunto derecho del eje Z,09.202.0067,Tornillo Allen de cabeza abombada M4×12,内六角半圆头螺钉 M4*12
+79,Conjunto derecho del eje Z,05.209.0040,Funda de silicona,硅胶套管
+79,Conjunto derecho del eje Z,06.201.0029,Rodamiento lineal LMT8LUU,LMT8LUU直线轴承
+79,Conjunto derecho del eje Z,06.201.0010,Rodamiento con brida MF148zz,MF148zz法兰轴承
+79,Conjunto derecho del eje Z,09.202.0062,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8
+79,Conjunto derecho del eje Z,06.202.0015,Eje guía del eje Z,Z光轴
+79,Conjunto derecho del eje Z,09.204.0023,Arandela plana M5,平垫M5
+79,Conjunto derecho del eje Z,06.203.0006,Tuerca del husillo trapezoidal,T型丝杆螺母
+79,Conjunto derecho del eje Z,09.201.0035,Tornillo Allen avellanado M3×12,内六角沉头螺钉 M3*12
+79,Conjunto derecho del eje Z,06.203.0016,"Husillo del eje Z, T8",Z轴丝杆-T8
+79,Conjunto derecho del eje Z,05.201.0233,"Unión delantera derecha de la plataforma con el eje Z, versión B",Z轴右前打印平台连接件-B版本
+79,Conjunto derecho del eje Z,09.202.0064,Tornillo Allen de cabeza abombada con arandela M3×6,内六角半圆头带垫片螺钉 M3*6
+79,Conjunto derecho del eje Z,20.206.0045,Conjunto de la polea dentada D5,D5同步轮组件
+80,Conjunto trasero del eje Z,20.205.0132,Conjunto trasero del eje Z: husillo y eje,Z轴后丝杆光轴组件
+81,Conjunto trasero del eje Z,05.201.0232,"Unión trasera de la plataforma con el eje Z, versión B",Z轴后打印平台连接件-B版本
+81,Conjunto trasero del eje Z,09.202.0067,Tornillo Allen de cabeza abombada M4×12,内六角半圆头螺钉 M4*12
+81,Conjunto trasero del eje Z,09.204.0027,Arandela plana M4,平垫 M4
+81,Conjunto trasero del eje Z,05.201.0237,"Bloque de fijación trasero del eje Z, versión B",Z轴后固定块-B版本
+81,Conjunto trasero del eje Z,20.206.0038,Conjunto del final de carrera del eje Z,Z轴限位开关组件
+81,Conjunto trasero del eje Z,05.209.0040,Funda de silicona,硅胶套管
+81,Conjunto trasero del eje Z,06.201.0029,Rodamiento lineal LMT8LUU,LMT8LUU直线轴承
+81,Conjunto trasero del eje Z,06.201.0010,Rodamiento con brida MF148zz,MF148zz法兰轴承
+81,Conjunto trasero del eje Z,06.202.0015,Eje guía del eje Z,Z光轴
+81,Conjunto trasero del eje Z,09.202.0062,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8
+81,Conjunto trasero del eje Z,09.204.0023,Arandela plana M5,平垫M5
+81,Conjunto trasero del eje Z,06.203.0016,"Husillo del eje Z, T8",Z轴丝杆-T8
+81,Conjunto trasero del eje Z,06.203.0006,Tuerca del husillo trapezoidal,T型丝杆螺母
+81,Conjunto trasero del eje Z,09.202.0064,Tornillo Allen de cabeza abombada con arandela M3×6,内六角半圆头带垫片螺钉 M3*6
+81,Conjunto trasero del eje Z,20.206.0045,Conjunto de la polea dentada D5,D5同步轮组件
+81,Conjunto trasero del eje Z,09.201.0035,Tornillo Allen avellanado M3×12,内六角沉头螺钉 M3*12
+82,Final de carrera del eje Z,20.206.0038,Conjunto del final de carrera del eje Z,Z轴限位开关组件
+83,Final de carrera del eje Z,05.201.0231,Carcasa del final de carrera,限位开关外壳
+83,Final de carrera del eje Z,09.206.0025,"Tornillo autorroscante Allen de cabeza cilíndrica, punta roma, M3×5",圆柱头内六角平尾自攻螺钉 M3*5
+83,Final de carrera del eje Z,01.201.0055,Sensor óptico de nivelación de la cama,调平光电开关
